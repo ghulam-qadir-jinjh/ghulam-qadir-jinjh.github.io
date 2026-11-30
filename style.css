@@ -21,3 +21,6 @@ h4 { font-size:1.1rem; margin:30px 0 10px; }
 .meta { color:var(--muted); font-size:.9rem; margin:2px 0 6px; }
 .item p { margin:6px 0 0; }
 footer { max-width:900px; margin:0 auto; padding:20px; color:var(--muted); font-size:.85rem; border-top:1px solid var(--line); }
+.org { display:flex; align-items:center; gap:16px; }
+.org img { width:64px; height:64px; object-fit:contain; background:#fff; border-radius:8px; padding:4px; border:1px solid var(--line); flex-shrink:0; }
+.org .info { flex:1; }
